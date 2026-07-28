@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.planning/
+.codex_tmp_openai_docs_cache/
+*.log
+*.jsonl
+llm_debug/
+*_output/
+batch_test_output/
