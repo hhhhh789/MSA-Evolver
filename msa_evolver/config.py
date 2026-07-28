@@ -8,8 +8,8 @@ from dataclasses import dataclass, field
 @dataclass(frozen=True)
 class LLMConfig:
     api_key: str = field(repr=False)
-    base_url: str = "https://api.openai.com/v1"
-    model: str = "gpt-5.4"
+    base_url: str 
+    model: str 
     timeout_seconds: float = 120.0
     transport_retries: int = 2
     validation_retries: int = 2

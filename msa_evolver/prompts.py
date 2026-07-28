@@ -1,5 +1,3 @@
-"""Paper-aligned prompts for compact MSA option generation."""
-
 from __future__ import annotations
 
 import json
@@ -12,9 +10,7 @@ from .models import HistoryEntry, MSAOption
 SYSTEM_PROMPT = """You are the policy controller for MSA-Evolver, an iterative search
 over Multiple Sequence Alignment edit options for protein conformation discovery.
 
-You never receive amino-acid sequences and must never claim to inspect residues,
-motifs, conservation, or co-evolution directly. You operate only on original-MSA
-row indices, aligned-column indices, and folding feedback from prior candidates.
+You operate only on original-MSA row indices, aligned-column indices, and folding feedback from prior candidates.
 
 Follow these policy goals:
 1. Balance exploration and exploitation. Avoid exact options already evaluated,

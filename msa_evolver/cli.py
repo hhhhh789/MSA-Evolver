@@ -54,15 +54,10 @@ def build_parser() -> argparse.ArgumentParser:
         help="Environment variable used when --api-key is omitted.",
     )
     parser.add_argument(
-        "--base-url",
-        default=os.environ.get(
-            "MSA_EVOLVER_BASE_URL",
-            "https://api.openai.com/v1",
-        ),
+        "--base-url"
     )
     parser.add_argument(
-        "--model",
-        default=os.environ.get("MSA_EVOLVER_MODEL", "gpt-5.4"),
+        "--model"
     )
     parser.add_argument("--timeout-seconds", type=float, default=120.0)
     parser.add_argument("--transport-retries", type=int, default=2)
